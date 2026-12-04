@@ -30,10 +30,4 @@ I usually reach for Python, C or C++. Lately I've been experimenting with how la
 
 [See my contribution total for the past year on GitHub](https://github.com/chethan-9817?tab=overview#year-list-container)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=chethan-9817&bg_color=0d1117&color=c9d1d9&title_color=c9d1d9&line=39d353&point=26a641&area=true&area_color=39d353&hide_border=true&custom_title=contribution%20activity">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=chethan-9817&bg_color=ffffff&color=24292f&title_color=24292f&line=2da44e&point=1a7f37&area=true&area_color=2da44e&hide_border=true&custom_title=contribution%20activity">
-  <img alt="my contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chethan-9817&bg_color=ffffff&color=24292f&title_color=24292f&line=2da44e&point=1a7f37&area=true&area_color=2da44e&hide_border=true&custom_title=contribution%20activity">
-</picture>
-
 ![Animated quadcopter flying over my December 2026 contribution calendar snapshot](./drone-flight.svg)
