@@ -1,11 +1,8 @@
-## yaho, I'm Chethan 👋
+# Hey, I'm Chethan 👋
 
-2nd year CS-DS (Computer Science & Data Science) engineering student at
-St Joseph Engineering College, Mangalore.
-Extremely moody, but I like building things that might actually be useful to people.
+I'm a second-year Computer Science & Data Science student at St Joseph Engineering College, Mangalore. I like making things I can test in the real world, from campus apps to the foam body of an RC plane.
 
-I mostly write Python, C and C++. Outside class I end up building full-stack apps,
-and lately I've been messing around with LLMs and RAG a lot.
+I usually reach for Python, C or C++. Lately I've been experimenting with how language models find and use information.
 
 ### things I've built
 
@@ -39,10 +36,4 @@ and lately I've been messing around with LLMs and RAG a lot.
   <img alt="my contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chethan-9817&bg_color=ffffff&color=24292f&title_color=24292f&line=2da44e&point=1a7f37&area=true&area_color=2da44e&hide_border=true&custom_title=contribution%20activity">
 </picture>
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chethan-9817/chethan-9817/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chethan-9817/chethan-9817/output/github-snake.svg">
-  <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/chethan-9817/chethan-9817/output/github-snake.svg">
-</picture>
+![Animated quadcopter flying over my December 2026 contribution calendar snapshot](./drone-flight.svg)
